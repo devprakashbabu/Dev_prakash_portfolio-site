@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- ========================================
+     HEAD
+========================================= -->
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Dev Prakash — Robotics & Embedded Systems</title>
+
+    <meta name="description"
+          content="Dev Prakash, engineering student building robotics,
+          embedded systems, computer vision and rapid prototypes.">
+
+    <meta name="theme-color" content="#0b0e10">
+    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700"
+      rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Three.js Import Map -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+        }
+    }
+    </script>
+
+</head>
+
+<body>
+    <!-- ANIMATED STAR BACKGROUND -->
+
+<div class="star-background" aria-hidden="true">
+
+    <div id="stars"></div>
+
+    <div id="stars2"></div>
+
+    <div id="stars3"></div>
+
+</div>
+
+    <!-- ========================================
+         HEADER / NAVIGATION
+    ========================================= -->
+
+    <header class="header" id="top">
+
+        <div class="nav-shell">
+
+            <a class="brand"
+               href="#top"
+               aria-label="Dev Prakash home">
+
+                <span class="brand-mark">
+                    D<span>P</span>
+                </span>
+
+                <span>
+                    DEV PRAKASH
+                    <small>ENGINEERING PORTFOLIO</small>
+                </span>
+
+            </a>
+
+            <!-- Mobile Menu Button -->
+
+            <button class="menu-btn"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <!-- Navigation Links -->
+
+            <nav aria-label="Main navigation">
+
+                <a href="#work">Projects</a>
+
+                <a href="#skills">Expertise</a>
+
+                <a href="#about">About</a>
+
+                <a href="#contact" class="nav-contact">
+                    Get in touch
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- ========================================
+         MAIN CONTENT START
+    ========================================= -->
+
+    <main>
+
+        <!-- ========================================
+             HERO SECTION
+        ========================================= -->
+
+        <section class="hero">
+
+            <!-- Background and 3D Model -->
+
+            <div class="hero-art">
+
+                <!-- Original Canvas -->
+                <canvas id="heroCanvas"
+                        aria-hidden="true">
+                </canvas>
+
+                <!-- Background Image -->
+                <div class="hero-image"></div>
+
+                <!-- Three.js Animated Robot -->
+                <div id="robot-model"></div>
+
+            </div>
+
+            <!-- Hero Text -->
+
+            <div class="container hero-inner">
+
+                <div class="hero-copy">
+
+                    <div class="location">
+
+                        <span class="pulse"></span>
+
+                        BASED IN FARIDABAD, INDIA
+
+                    </div>
+
+                    <h1>
+                        Engineering<br>
+                        the <em>physical</em><br>
+                        world.
+                    </h1>
+
+                   
+
+                    <!-- Hero Buttons -->
+
+                    <div class="hero-actions">
+
+                        <a class="button primary"
+                           href="#work">
+
+                            Explore my work
+
+                        </a>
+
+                        <a class="button outline"
+                           href="https://github.com/devprakashbabu"
+                           target="_blank"
+                           rel="noopener">
+
+                            GitHub
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Hero Bottom Bar -->
+
+            <div class="hero-bottom container">
+
+                <span>
+
+                    <i></i> HARDWARE
+                    <i></i> SOFTWARE
+                    <i></i> MECHANICAL DESIGN
+
+                </span>
+
+                <a href="#work" class="scroll-link">
+
+                    SCROLL TO EXPLORE
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ========================================
+             PROJECTS SECTION
+        ========================================= -->
+
+        <section class="section work" id="work">
+
+            <div class="container">
+
+                <!-- Section Heading -->
+
+                <div class="section-top">
+
+                    <div>
+
+                        <h2>
+                            My <em>project's.</em>
+                        </h2>
+
+                    </div>
+
+                    
+
+                </div>
+
+
+                <!--
+                    IMPORTANT:
+                    All project cards and thumbnails are
+                    generated here by script.js.
+
+                    MARCO
+                    Robotic Hand
+                    AI Face Recognition
+                    No-Warp
+                    Line Following Robot
+                    Li-Fi
+                -->
+
+                <div id="projects"
+                     class="project-grid">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ========================================
+             SKILLS SECTION
+        ========================================= -->
+
+        <!-- ========================================
+     TECHNICAL EXPERTISE SECTION
+========================================= -->
+
+<section class="section skills" id="skills">
+
+    <div class="container">
+
+        <!-- SECTION HEADING -->
+
+        <div class="section-top">
+
+            <div>
+                <p class="eyebrow">TECHNICAL EXPERTISE</p>
+
+                <h2>
+                    Built across<br>
+                    <em>the full stack.</em>
+                </h2>
+            </div>
+
+            
+
+        </div>
+
+
+        <!-- MOVING CAROUSEL START -->
+
+        <div class="expertise-carousel">
+
+            <div class="expertise-track">
+
+                <div class="skill-grid">
+
+
+                    <!-- CARD 1: EMBEDDED SYSTEMS -->
+
+                    <article class="skill-card">
+
+                        <div class="skill-icon chip-icon">
+                            <span></span>
+                        </div>
+
+                        <h3>Embedded Systems</h3>
+
+                        <p>
+                            Microcontrollers, electronics
+                            and real-time control.
+                        </p>
+
+                        <div class="tags">
+                            <span>ESP32</span>
+                            <span>Arduino</span>
+                            <span>Teensy</span>
+                            <span>Raspberry Pi</span>
+                            <span>IoT / GSM</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- CARD 2: SOFTWARE & VISION -->
+
+                    <article class="skill-card">
+
+                        <div class="skill-icon terminal-icon">
+                            ⌘
+                        </div>
+
+                        <h3>Software & Vision</h3>
+
+                        <p>
+                            Computer vision, logic
+                            and device integration.
+                        </p>
+
+                        <div class="tags">
+                            <span>C / C++</span>
+                            <span>Python</span>
+                            <span>OpenCV</span>
+                            <span>Face Recognition</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- CARD 3: ROBOTICS & CONTROL -->
+
+                    <article class="skill-card">
+
+                        <div class="skill-icon motion-icon">
+                            <span></span>
+                        </div>
+
+                        <h3>Robotics & Control</h3>
+
+                        <p>
+                            Actuation, sensor feedback
+                            and autonomous motion.
+                        </p>
+
+                        <div class="tags">
+                            <span>PID Control</span>
+                            <span>Servo Actuation</span>
+                            <span>Sensors</span>
+                            <span>ROS 2 · Learning</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- CARD 4: DESIGN & PROTOTYPING -->
+
+                    <article class="skill-card">
+
+                        <div class="skill-icon cube-icon">
+                            ◇
+                        </div>
+
+                        <h3>Design & Prototyping</h3>
+
+                        <p>
+                            Turning concepts into
+                            manufacturable mechanisms.
+                        </p>
+
+                        <div class="tags">
+                            <span>Fusion 360</span>
+                            <span>3D Printing</span>
+                            <span>G-code</span>
+                            <span>Slicing</span>
+                        </div>
+
+                    </article>
+
+
+                </div> <!-- END SKILL GRID -->
+
+            </div> <!-- END EXPERTISE TRACK -->
+
+        </div> <!-- END EXPERTISE CAROUSEL -->
+
+    </div> <!-- END CONTAINER -->
+
+</section>
+
+<!-- ========================================
+     TECHNICAL EXPERTISE SECTION END
+========================================= -->
+
+        <!-- ========================================
+            <!-- ========================================
+     EXPERIENCE & LEADERSHIP
+========================================= -->
+
+<section class="section leadership" id="experience">
+
+    <div class="container">
+
+        <!-- SECTION HEADING -->
+
+        <div class="section-top">
+
+            <div>
+
+                <p class="eyebrow">
+                    EXPERIENCE & LEADERSHIP
+                </p>
+
+                <h2>
+                    Beyond the <em>workbench.</em>
+                </h2>
+
+            </div>
+
+           
+
+        </div>
+
+
+        <div class="leadership-grid">
+
+
+            <!-- CARD 1: INTERNSHIP -->
+
+            <article class="leadership-card">
+
+                <div class="leadership-number">
+                    5 Months
+                </div>
+
+                <h3>Project Intern</h3>
+
+                <span class="leadership-date">
+                    March 12 – August 10, 2026
+                </span>
+
+                <p>
+                    Worked on engineering prototypes,
+                    hardware integration and applied
+                    technical projects during a
+                    five-month college internship.
+                </p>
+
+            </article>
+
+
+            <!-- CARD 2: LAB SETUP -->
+
+            <article class="leadership-card">
+
+                <div class="leadership-number">
+                    3 Labs
+                </div>
+
+                <h3>Lab Setup Lead / Contributor</h3>
+
+                <p>
+                    Assisted in setting up and
+                    operationalizing three dedicated
+                    institutional facilities.
+                </p>
+
+                <div class="tags">
+                    <span>Drone Lab</span>
+                    <span>Robotics Lab</span>
+                    <span>Innovation Cell</span>
+                </div>
+
+            </article>
+
+
+            <!-- CARD 3: EVENT COORDINATOR -->
+
+            <article class="leadership-card leadership-wide">
+
+                <div class="leadership-content">
+
+                    <span class="leadership-date">
+                        NATIONAL LEVEL · 2026
+                    </span>
+
+                    <h3>Junior Technovia 2026</h3>
+
+                    <h4>Event Coordinator</h4>
+
+                    <p>
+                        Coordinated planning, logistics
+                        and execution for a national-level
+                        technical event.
+                    </p>
+
+                </div>
+
+                <img
+                    src="images/technovia.jpg"
+                    alt="Junior Technovia 2026"
+                    class="leadership-image"
+                    loading="lazy"
+                >
+
+            </article>
+
+
+            <!-- CARD 4: WORKSHOP -->
+
+            <article class="leadership-card">
+
+                <h3>Technical Workshop Facilitator</h3>
+
+                <p>
+                    Conducted hands-on workshops on
+                    3D Printing and Robotics for
+                    students and participants.
+                </p>
+
+                <img
+                    src="images/workshop.jpg"
+                    alt="Technical workshop"
+                    class="leadership-image"
+                    loading="lazy"
+                >
+
+            </article>
+
+
+            <!-- CARD 5: COMPETITIVE ROBOTICS -->
+
+            <article class="leadership-card">
+
+                <div class="leadership-number">
+                    3× Winner
+                </div>
+
+                <h3>Competitive Robotics</h3>
+
+                <p>
+                    Won first place three times in
+                    Line Following Robot competitions.
+                </p>
+
+                <div class="leadership-divider"></div>
+
+                <h3>eYRC#5702</h3>
+
+                <p>
+                    Team Leader, e-Yantra Robotics
+                    Competition — IIT Bombay.
+                </p>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EXPERIENCE & LEADERSHIP END -->
+
+        <!-- ========================================
+             CONTACT SECTION
+        ========================================= -->
+
+        <!-- ========================================
+     CONTACT SECTION
+========================================= -->
+
+<section class="contact" id="contact">
+
+    <div class="container contact-inner">
+
+
+        <!-- CONTACT HEADING -->
+
+        <div class="contact-intro">
+
+            <div class="availability">
+                <span class="availability-dot"></span>
+                OPEN TO COLLABORATIONS
+            </div>
+
+            <h2>
+                Great ideas begin with
+                <em>a conversation.</em>
+            </h2>
+
+            <p>
+                Let's collaborate on robotics,
+                embedded systems, research
+                and emerging technologies.
+            </p>
+
+            <div class="contact-location">
+                ◉ Faridabad, India
+            </div>
+
+        </div>
+
+
+        <!-- CONTACT LINKS -->
+
+        <div class="contact-links">
+
+
+            <!-- EMAIL -->
+
+            <a class="contact-link email-link"
+               href="mailto:dev995332@gmail.com">
+
+                <div class="contact-icon">
+                    ✉
+                </div>
+
+                <span>
+                    <small>EMAIL</small>
+                    dev995332@gmail.com
+                </span>
+
+                <div class="contact-arrow">↗</div>
+
+            </a>
+
+
+            <!-- LINKEDIN -->
+
+            <a class="contact-link linkedin-link"
+               href="https://www.linkedin.com/in/dev-prakash-1b5b7833a/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <div class="contact-icon">
+                    in
+                </div>
+
+                <span>
+                    <small>LINKEDIN</small>
+                    Dev Prakash
+                </span>
+
+                <div class="contact-arrow">↗</div>
+
+            </a>
+
+
+            <!-- GITHUB -->
+
+            <a class="contact-link github-link"
+               href="https://github.com/devprakashbabu"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <div class="contact-icon">
+                    &lt;/&gt;
+                </div>
+
+                <span>
+                    <small>GITHUB</small>
+                    devprakashbabu
+                </span>
+
+                <div class="contact-arrow">↗</div>
+
+            </a>
+
+
+            <!-- YOUTUBE -->
+
+            <a class="contact-link youtube-link"
+               href="https://www.youtube.com/@DevAlTechnologies"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <div class="contact-icon">
+                    ▶
+                </div>
+
+                <span>
+                    <small>YOUTUBE</small>
+                    DevAl Technologies
+                </span>
+
+                <div class="contact-arrow">↗</div>
+
+            </a>
+
+
+            <!-- COPY EMAIL BUTTON -->
+
+            <button class="copy-btn" id="copyEmail">
+
+                Copy email address
+
+            </button>
+
+            <p id="copyStatus" aria-live="polite"></p>
+
+
+        </div> <!-- END CONTACT LINKS -->
+
+    </div> <!-- END CONTAINER -->
+
+</section>
+
+<!-- ========================================
+     CONTACT SECTION END
+========================================= -->
+    <!-- ========================================
+         MAIN CONTENT END
+    ========================================= -->
+
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+
+    <footer>
+
+        <div class="container footer-inner">
+
+            <div>
+
+                <a class="brand footer-brand" href="#top">
+
+                    <span class="brand-mark">
+
+                        D<span>P</span>
+
+                    </span>
+
+                    <span>DEV PRAKASH</span>
+
+                </a>
+
+                <p>
+                    Robotics · Embedded Systems · Engineering
+                </p>
+
+            </div>
+
+            <span>© 2026 Dev Prakash</span>
+
+            <a href="#top">
+
+                Back to top
+
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ========================================
+         PROJECT POPUP / DIALOG
+    ========================================= -->
+
+    <dialog id="projectDialog"
+            aria-labelledby="dialogTitle">
+
+        <button class="close"
+                aria-label="Close project">
+
+            ×
+
+        </button>
+
+        <div id="dialogContent"></div>
+
+    </dialog>
+
+
+    <!-- ========================================
+         JAVASCRIPT LIBRARIES
+    ========================================= -->
+
+    <!-- GSAP Library -->
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+    <!-- GSAP ScrollTrigger -->
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+
+
+    <!-- ========================================
+         YOUR JAVASCRIPT FILES
+    ========================================= -->
+
+    <!-- Portfolio Projects and Navigation -->
+
+    <script src="script.js"></script>
+
+    <!-- GSAP Animations -->
+
+    <script src="animation.js"></script>
+
+    <!-- Three.js Robot Model -->
+
+    <script type="module" src=""></script>
+
+</body>
+
+</html>
