@@ -2467,3 +2467,80 @@ nav a,
     transform: translateY(-3px);
     box-shadow: 0 0 20px #C5CDD640;
 }
+/* ========================================
+   MOBILE HERO OPTIMIZATION
+======================================== */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 100svh;
+        height: auto;
+        overflow: hidden;
+    }
+
+    /* Robot background image */
+
+    .hero-image {
+        background-size: 150% auto;
+        background-position: center top;
+        background-repeat: no-repeat;
+        opacity: 0.65;
+    }
+
+    /* Hero content */
+
+    .hero-inner {
+        min-height: 100svh;
+        display: flex;
+        align-items: flex-end;
+        padding-top: 100px;
+        padding-bottom: 80px;
+        box-sizing: border-box;
+    }
+
+    .hero-copy {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Heading */
+
+    .hero h1 {
+        font-size: clamp(36px, 10vw, 52px);
+        letter-spacing: 0;
+        line-height: 1.15;
+        margin-bottom: 20px;
+    }
+
+    /* Location */
+
+    .location {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    /* Introduction */
+
+    .hero-intro {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* Buttons */
+
+    .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero-actions .button {
+        padding: 14px 20px;
+        font-size: 14px;
+    }
+
+    .hero-bottom {
+        display: none;
+    }
+}
