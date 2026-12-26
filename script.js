@@ -13,15 +13,35 @@ gallery: [
     'images/marco-1.jpg',
 ],
 
-videos: [
-    'videos/marco-demo.mp4'
-],
         category: ['Innovation & R&D'],
         status: 'IN DEVELOPMENT',
 
         summary: 'An intelligent upper-body humanoid robot.',
 
-        details: 'MARCO is an upper-body humanoid robot featuring two articulated hands, a silicone-faced head, chest, back and touchscreen display. Hand hardware has been tested. Conversational AI, full-body simulation and handshake motion are in progress.',
+        details: `
+        A multi-finger mechanical robotic hand designed
+        to replicate human hand movements using servo
+        motors, tendon mechanisms and real-time
+        camera-based gesture recognition.
+
+        <br><br>
+
+        The system uses OpenCV and MediaPipe to track
+        human finger movements and control the robotic
+        hand through a microcontroller.
+
+        <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+    `,
+        
 
         tags: [
             'Raspberry Pi 5',
@@ -42,15 +62,26 @@ videos: [
         id: 'warp',
         title: 'No-Warp',
         image: 'images/no-warp.jpg',
- videos: [
-    'videos/warp-demo.mp4'
-], 
         category: ['Innovation & R&D'],
         status: 'SHORTLISTED',
 
         summary: 'An ABS 3D printing bed-adhesion solution.',
 
-        details: 'No-Warp addresses the problem of material warping during ABS 3D printing by investigating improved print bed adhesion. The project was shortlisted by Yukti Foundation.',
+        details: `
+        No-Warp addresses the problem of material warping during ABS 3D printing
+        by investigating improved print bed adhesion. The project was shortlisted
+        by Yukti Foundation.
+        <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+        `,
 
         tags: [
             '3D Printing',
@@ -74,7 +105,21 @@ videos: [
 
         summary: 'Wireless data transmission using light.',
 
-        details: 'A light-based wireless communication prototype designed to transmit information through optical signals instead of conventional radio-frequency communication.',
+        details: `
+        A light-based wireless communication prototype designed to transmit
+        information through optical signals instead of conventional
+        radio-frequency communication.
+         <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+        `,
 
         tags: [
             'Optical Communication',
@@ -95,17 +140,25 @@ videos: [
         image: 'images/vision.jpg',
 gallery: [
     'images/vision-1.jpg',
-],
-
-videos: [
-    'videos/vision-demo.mp4'
-],    
+],   
 
         category: ['Innovation & R&D'],
 
         summary: 'An intelligent facial recognition system.',
 
-        details: 'A computer vision system designed to detect and recognize human faces using camera input, machine learning and embedded computing.',
+        details: `A computer vision system designed to detect and recognize human faces
+         using camera input, machine learning and embedded computing.
+          <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+        `,
 
         tags: [
             'Python',
@@ -125,14 +178,24 @@ videos: [
         id: 'hand',
         title: 'Anthropomorphic Robotic Hand',
         image: 'images/hand.jpg',
-videos: [
-    'videos/hand-demo.mp4'
-],
         category: ['Innovation & R&D'],
 
         summary: 'A tendon-driven robotic hand replicating human finger movements.',
 
-        details: 'A multi-finger mechanical hand developed to replicate human hand kinematics and actuation using servo motors, tendon mechanisms and camera-based gesture recognition.',
+        details: `A multi-finger mechanical hand developed to replicate human hand
+         kinematics and actuation using servo motors, tendon mechanisms and
+          camera-based gesture recognition.
+           <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+          `,
 
         tags: [
             'Arduino',
@@ -158,14 +221,23 @@ videos: [
         id: 'michael',
         title: 'Michael the Robot',
         image: 'images/michael.jpg',
-        videos: [
-    'videos/michael-demo.mp4'
-],
         category: ['Robotics & Animatronics'],
 
         summary: 'A realistic animatronic eye mechanism.',
 
-        details: 'Michael is a 3D-printed animatronic eye mechanism driven by servo motors to achieve realistic eye movements.',
+        details: `Michael is a 3D-printed animatronic eye mechanism driven by
+         servo motors to achieve realistic eye movements.
+          <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+         `,
 
         tags: [
             'Animatronics',
@@ -185,14 +257,23 @@ videos: [
         id: 'jammy',
         title: 'Jammy the Robot',
         image: 'images/jammy.jpg',
-        videos: [
-    'videos/jammy-demo.mp4'
-],
         category: ['Robotics & Animatronics'],
 
         summary: 'A four-degree-of-freedom robot.',
 
-        details: 'Jammy is a 4-DOF robotic platform integrated with a front-mounted ultrasonic sensor for environmental sensing.',
+        details: `Jammy is a 4-DOF robotic platform integrated with a front-mounted
+         ultrasonic sensor for environmental sensing.
+          <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+         `,
 
         tags: [
             '4-DOF',
@@ -212,14 +293,23 @@ videos: [
         id: 'spherical',
         title: 'Spherical Bot',
         image: 'images/spherical-bot.jpg',
-        videos: [
-    'videos/spherical-demo.mp4'
-],
         category: ['Robotics & Animatronics'],
 
         summary: 'A spherical robot with an internal drive mechanism.',
 
-        details: 'A ball-shaped robotic platform that uses internal drive mechanics to achieve locomotion and directional movement.',
+        details: `A ball-shaped robotic platform that uses internal drive mechanics
+         to achieve locomotion and directional movement.
+          <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+         `,
 
         tags: [
             'Mechanical Design',
@@ -239,15 +329,24 @@ videos: [
         id: 'line',
         title: 'Line Following Robot',
         image: 'images/lfr.jpg',
-        videos: [
-    'videos/lfr-demo.mp4'
-],
         category: ['Robotics & Animatronics'],
         status: '3X COMPETITION WINNER',
 
         summary: 'A high-speed autonomous line-tracking robot.',
 
-        details: 'An autonomous competition robot using infrared sensors and motor control to achieve precise and high-speed path tracking.',
+        details: `An autonomous competition robot using infrared sensors and motor control
+         to achieve precise and high-speed path tracking.
+          <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+         `,
 
         tags: [
             'Arduino',
@@ -268,14 +367,23 @@ videos: [
         id: 'soccer',
         title: 'Robo-Soccer Bot',
         image: 'images/robo-soccer.jpg',
-        videos: [
-    'videos/soccer-demo.mp4'
-],
         category: ['Robotics & Animatronics'],
 
         summary: 'A competitive mobile robot for robotic soccer.',
 
-        details: 'A mobile robotic platform designed for competitive robot soccer, focusing on speed, maneuverability, directional control and ball manipulation.',
+        details: `A mobile robotic platform designed for competitive robot soccer,
+         focusing on speed, maneuverability, directional control and ball manipulation.
+          <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+         `,
 
         tags: [
             'Motor Control',
@@ -304,7 +412,19 @@ videos: [
 
         summary: 'A health-focused stress monitoring prototype.',
 
-        details: 'A healthcare-oriented monitoring kit developed to explore stress-level monitoring through electronic sensing and embedded systems.',
+        details: `A healthcare-oriented monitoring kit developed to explore stress-level
+         monitoring through electronic sensing and embedded systems.
+          <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+         `,
 
         tags: [
             'Healthcare',
@@ -327,7 +447,19 @@ videos: [
 
         summary: 'An IoT-based household appliance control system.',
 
-        details: 'A connected home automation system designed to control electrical appliances using microcontrollers, relay modules and wireless communication.',
+        details: `A connected home automation system designed to control electrical appliances
+         using microcontrollers, relay modules and wireless communication.
+          <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+         `,
 
         tags: [
             'ESP32',
@@ -348,14 +480,22 @@ videos: [
         id: 'sos',
         title: 'Automatic Emergency SOS System',
         image: 'images/sos.jpg',
-        videos: [
-    'videos/sos-demo.mp4'
-],
         category: ['IoT, Embedded & Health Tech'],
 
         summary: 'An automated emergency alert system.',
 
-        details: 'An embedded safety system designed to trigger emergency calls and messages when activated.',
+        details: `An embedded safety system designed to trigger emergency calls and messages when activated.
+         <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+        `,
 
         tags: [
             'GSM',
@@ -375,14 +515,23 @@ videos: [
         id: 'doorlock',
         title: 'Smart Door Lock System',
         image: 'images/door-lock.jpg',
-        videos: [
-    'videos/doorlock-demo.mp4'
-],
         category: ['IoT, Embedded & Health Tech'],
 
         summary: 'An automated electronic access control system.',
 
-        details: 'A smart locking mechanism designed to provide electronic access control through RFID authentication and embedded hardware.',
+        details: `A smart locking mechanism designed to provide electronic access control
+         through RFID authentication and embedded hardware.
+          <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
+         `,
 
         tags: [
             'RFID',
@@ -443,6 +592,16 @@ videos: [
 
         <strong>Intellectual Property:</strong>
         Provisional patent filed on July 11, 2026.
+         <br><br>
+
+        <a href="https://drive.google.com/drive/folders/1VaJeHbAQP4nWEPRYjH1nOJjLR_yqaWTT"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            Watch Project Video ↗
+
+        </a>
     `,
 
     tags: [
