@@ -2544,3 +2544,27 @@ nav a,
         display: none;
     }
 }
+.project-link {
+    display: inline-block;
+    padding: 12px 22px;
+    margin-top: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #C5CDD6,
+        #8395A7
+    );
+
+    color: #090A0F;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.project-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(197, 205, 214, 0.35);
+}
